@@ -1,7 +1,3 @@
-"""
-Usage:
-    python3 train.py <config_path>
-"""
 import sys
 from pathlib import Path
 from typing import Dict, Optional, Tuple
@@ -18,9 +14,11 @@ from torch.utils.data import DataLoader
 from torch.utils.tensorboard import SummaryWriter
 from torch_topological.nn import SignatureLoss, VietorisRipsComplex
 
+print(str(Path(__file__).parent))
 sys.path.insert(0, str(Path(__file__).parent))
-from tvsd_dataset import TVSDDataset, LabeledTVSD
-from utils import load_config
+
+from src.tvsd_dataset import TVSDDataset, LabeledTVSD
+from src.utils import load_config
 
 
 app = typer.Typer(pretty_exceptions_enable=False)

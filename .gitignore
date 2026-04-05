@@ -65,3 +65,8 @@ runs/
 *.pt
 *.pth
 data/
+
+.ruff_cache
+
+notebooks
+.ipynb
