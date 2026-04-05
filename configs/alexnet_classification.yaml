@@ -17,12 +17,12 @@ transforms:
   train:
     augmentations:
       - [Resize,               256]
-      - [RandomHorizontalFlip, 0.5]
-      - [RandomVerticalFlip,   0.1]
-      - [RandomRotation,       15]
+      - [RandomHorizontalFlip, 0.3]
+      - [RandomVerticalFlip,   0.3]
+      - [RandomRotation,       5]
       - [RandomAffine,         0, [0.1, 0.1]]
-      - [ColorJitter,          0.2, 0.2, 0.2, 0.05]
-      - [GaussianBlur,         3]
+      - [ColorJitter,          0.05, 0.05, 0.05, 0.05]
+      - [GaussianBlur,         0]
     normalize_mean: [0.485, 0.456, 0.406]
     normalize_std:  [0.229, 0.224, 0.225]
   val:
@@ -32,13 +32,13 @@ transforms:
     normalize_std:  [0.229, 0.224, 0.225]
 
 training:
-  epochs: 20
-  batch_size: 32
+  epochs: 100
+  batch_size: 64
   num_workers: 4
 
 optimizer:
   name: AdamW
-  lr: 1.0e-4
+  lr: 1.0e-3
   weight_decay: 1.0e-4
 
 scheduler:
@@ -47,8 +47,8 @@ scheduler:
 
 loss:
   lam: 0.1
-  topo_dim: 2
-  sig_dim:  0
+  topo_dim: 3
+  sig_dim:  3
 
 tensorboard:
   log_dir: "runs/alexnet_mua"
