@@ -14,7 +14,6 @@ from torch.utils.data import DataLoader
 from torch.utils.tensorboard import SummaryWriter
 from torch_topological.nn import SignatureLoss, VietorisRipsComplex
 
-print(str(Path(__file__).parent))
 sys.path.insert(0, str(Path(__file__).parent))
 
 from src.tvsd_dataset import TVSDDataset, LabeledTVSD
@@ -260,7 +259,7 @@ def main(
         metadata_path=root_path / data_cfg["metadata_path"],
         images_root=root_path / data_cfg["images_root"],
         monkey=monkey,
-        mapping_path=mapping_path,
+        mapping_path=root_path / mapping_path,
         region=region,
         split="train",
         transform=train_transform,
