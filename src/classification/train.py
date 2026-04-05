@@ -21,6 +21,7 @@ from src.utils import load_config
 
 
 app = typer.Typer(pretty_exceptions_enable=False)
+torch.random_seed(42)
 
 
 def _get_module(model: nn.Module, dotted_path: str) -> nn.Module:
@@ -264,7 +265,11 @@ def main(
         split="train",
         transform=train_transform,
     ))
-    train_ds, val_ds = train_test_split(dataset, test_size=0.2, shuffle=True)
+    train_ds, val_ds = train_test_split(
+        dataset, 
+        test_size=0.2, 
+        shuffle=True,
+        random_state=42)
     # val_ds = LabeledTVSD(TVSDDataset(
     #     mua_path=root_path / data_cfg["mua_path"],
     #     metadata_path=root_path / data_cfg["metadata_path"],
