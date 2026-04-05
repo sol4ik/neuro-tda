@@ -1,96 +1,54 @@
-# ============================================================
-# Training configuration for vision model + TVSD neural data
-# ============================================================
-# Run: python train_alexnet.py train_config.yaml
-
-# ------------------------------------------------------------
-# Model
-# Supported: any torchvision.models name.
-# embedding_layer: dotted path to layer whose output is the
-#   embedding vector passed to the topological loss.
-# head_layer: dotted path to the final Linear layer that will
-#   be replaced with Linear(in_features, n_classes).
-#
-# Common presets:
-#   alexnet       embedding_layer: classifier.5   head_layer: classifier.6
-#   vgg16         embedding_layer: classifier.5   head_layer: classifier.6
-#   resnet50      embedding_layer: avgpool         head_layer: fc
-#   efficientnet_b0  embedding_layer: avgpool      head_layer: classifier.1
-#   vit_b_16      embedding_layer: encoder         head_layer: heads.head
-# ------------------------------------------------------------
 model:
-  name: alexnet
+  name: alexnet                     # any torchvision.models name
   pretrained: true
-  embedding_layer: "classifier.5"   # output fed to topological loss
+  embedding_layer: "classifier.5"   # dotted path to layer whose output fed to topological loss
   head_layer: "classifier.6"        # replaced with Linear(in_features, n_classes)
 
-# ------------------------------------------------------------
-# Dataset
-# ------------------------------------------------------------
 data:
   root_path:     ".."
   mua_path:      "TVSD/monkeyN/THINGS_normMUA.mat"
   metadata_path: "TVSD/monkeyN/_logs/things_imgs.mat"
   images_root:   "data/object_images"
   mapping_path:  "TVSD/monkeyN/_logs/1024chns_mapping_20220105.mat"
-  monkey: "monkeyN"   # monkeyN | monkeyF  (ignored when region: ALL)
-  region: "ALL"       # ALL | V1 | V4 | IT
+  monkey: "monkeyN"                 # monkeyN | monkeyF  (ignored when region: ALL)
+  region: "ALL"                     # ALL | V1 | V4 | IT
 
-# ------------------------------------------------------------
-# Image transforms
-# All keys are optional; omit or set to null to skip that op.
-# Transforms are applied in the order listed below.
-# ------------------------------------------------------------
 transforms:
   train:
-    resize: 256
+    augmentations:
+      - [Resize,               256]
+      - [RandomHorizontalFlip, 0.5]
+      - [RandomVerticalFlip,   0.1]
+      - [RandomRotation,       15]
+      - [RandomAffine,         0, [0.1, 0.1]]
+      - [ColorJitter,          0.2, 0.2, 0.2, 0.05]
+      - [GaussianBlur,         3]
     normalize_mean: [0.485, 0.456, 0.406]
     normalize_std:  [0.229, 0.224, 0.225]
   val:
-    resize: 256
+    augmentations:
+      - [Resize, 256]
     normalize_mean: [0.485, 0.456, 0.406]
     normalize_std:  [0.229, 0.224, 0.225]
 
-# ------------------------------------------------------------
-# Training loop
-# ------------------------------------------------------------
 training:
   epochs: 20
   batch_size: 64
   num_workers: 4
 
-# ------------------------------------------------------------
-# Optimizer  (any torch.optim class)
-# ------------------------------------------------------------
 optimizer:
   name: AdamW
   lr: 1.0e-4
   weight_decay: 1.0e-4
 
-# ------------------------------------------------------------
-# LR Scheduler  (any torch.optim.lr_scheduler class)
-# T_max defaults to training.epochs when null.
-# ------------------------------------------------------------
 scheduler:
   name: CosineAnnealingLR
   T_max: null
 
-# ------------------------------------------------------------
-# Loss
-# lam_ce:   weight for CrossEntropyLoss (classification)
-# lam_topo: weight for SignatureLoss (topology alignment);
-#           set to 0.0 to disable entirely
-# topo_dim: VietorisRipsComplex max homology dim (0 or 1)
-# sig_dim: SignatureLoss homology dimensions to match
-# ------------------------------------------------------------
 loss:
-  lam_ce:   1.0
-  lam_topo: 1.0
-  topo_dim: 1
+  lam: 0.1
+  topo_dim: 2
   sig_dim:  0
 
-# ------------------------------------------------------------
-# Logging
-# ------------------------------------------------------------
 tensorboard:
   log_dir: "runs/alexnet_mua"
