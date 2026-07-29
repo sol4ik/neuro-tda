@@ -59,7 +59,6 @@ Thumbs.db
 
 # Project-specific: large data and outputs
 runs/
-runs-old/
 *.mat
 *.h5
 *.hdf5
