@@ -8,6 +8,18 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "torch-topological>=0.1.9",
+    "numpy>=2.4.4",
+    "scipy>=1.17.1",
+    "h5py>=3.16.0",
+    "pillow>=12.2.0",
+    "scikit-learn>=1.8.0",
+    "pyyaml>=6.0.3",
+    "loguru>=0.7.3",
+    "typer>=0.24.1",
+    "lightning>=2.6.1",
 ]
 
 

@@ -5,6 +5,7 @@ import h5py
 import numpy as np
 import scipy.io
 import torch
+from loguru import logger
 from PIL import Image
 from torch.utils.data import Dataset
 
@@ -91,6 +92,8 @@ class TVSDDataset(Dataset):
         else:
             self.region_mask = None  # all channels
 
+        logger.info("Region mask built successfully")
+
         # Load MUA data and channel-level metadata, apply region mask
         with h5py.File(self.mua_path, "r") as f:
             mua_key = f"{split}_MUA"
@@ -107,6 +110,8 @@ class TVSDDataset(Dataset):
                 "SNR_max": f["SNR_max"][:].squeeze(),   # (n_channels,)
             }
 
+        logger.info("MUA data loaded successfully")
+
         mask = self.region_mask  # boolean (n_channels,) or None
         self.mua_data = mua_all[:, mask] if mask is not None else mua_all
 
@@ -118,6 +123,8 @@ class TVSDDataset(Dataset):
 
         # Load image paths from metadata
         self.image_paths = self._load_image_paths()
+
+        logger.info("Images loaded successfully")
 
         if len(self.image_paths) != len(self.mua_data):
             raise ValueError(

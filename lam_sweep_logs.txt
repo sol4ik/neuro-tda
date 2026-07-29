@@ -1,0 +1,198 @@
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 13/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:40 • 0:00:00 28.80it/s v_num: 1.000 train/loss_step: 7.528 train/ce_loss_step: 7.528 train/topo_loss_step: 0.000           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.623 val/accuracy: 0.000 train/loss_epoch: 7.539           
+                                                                                            train/ce_loss_epoch: 7.539 train/topo_loss_epoch: 0.000 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 11/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:44 • 0:00:00 26.25it/s v_num: 0.000 train/loss_step: 7.635 train/ce_loss_step: 7.553 train/topo_loss_step: 0.814           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.616 val/accuracy: 0.000 train/loss_epoch: 7.637           
+                                                                                            train/ce_loss_epoch: 7.544 train/topo_loss_epoch: 0.931 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 12/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 26.10it/s v_num: 0.000 train/loss_step: 7.797 train/ce_loss_step: 7.615 train/topo_loss_step: 0.910           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.613 val/accuracy: 0.000 train/loss_epoch: 7.730           
+                                                                                            train/ce_loss_epoch: 7.546 train/topo_loss_epoch: 0.920 train/accuracy_epoch: 0.001                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 11/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 25.93it/s v_num: 0.000 train/loss_step: 7.923 train/ce_loss_step: 7.598 train/topo_loss_step: 1.085           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.605 val/accuracy: 0.000 train/loss_epoch: 7.824           
+                                                                                            train/ce_loss_epoch: 7.550 train/topo_loss_epoch: 0.914 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 11/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 26.04it/s v_num: 0.000 train/loss_step: 7.867 train/ce_loss_step: 7.544 train/topo_loss_step: 0.806           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.609 val/accuracy: 0.000 train/loss_epoch: 7.914           
+                                                                                            train/ce_loss_epoch: 7.552 train/topo_loss_epoch: 0.905 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 13/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 26.06it/s v_num: 0.000 train/loss_step: 7.970 train/ce_loss_step: 7.556 train/topo_loss_step: 0.829           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.603 val/accuracy: 0.000 train/loss_epoch: 8.006           
+                                                                                            train/ce_loss_epoch: 7.555 train/topo_loss_epoch: 0.903 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 12/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:44 • 0:00:00 26.19it/s v_num: 0.000 train/loss_step: 8.232 train/ce_loss_step: 7.681 train/topo_loss_step: 0.917           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.595 val/accuracy: 0.000 train/loss_epoch: 8.086           
+                                                                                            train/ce_loss_epoch: 7.560 train/topo_loss_epoch: 0.878 train/accuracy_epoch: 0.001                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 13/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 26.17it/s v_num: 0.000 train/loss_step: 8.040 train/ce_loss_step: 7.526 train/topo_loss_step: 0.735           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.597 val/accuracy: 0.000 train/loss_epoch: 8.179           
+                                                                                            train/ce_loss_epoch: 7.559 train/topo_loss_epoch: 0.885 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 12/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 26.04it/s v_num: 0.000 train/loss_step: 8.344 train/ce_loss_step: 7.608 train/topo_loss_step: 0.919           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.591 val/accuracy: 0.000 train/loss_epoch: 8.263           
+                                                                                            train/ce_loss_epoch: 7.562 train/topo_loss_epoch: 0.876 train/accuracy_epoch: 0.001                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 12/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 26.06it/s v_num: 0.000 train/loss_step: 8.423 train/ce_loss_step: 7.724 train/topo_loss_step: 0.776           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.586 val/accuracy: 0.000 train/loss_epoch: 8.351           
+                                                                                            train/ce_loss_epoch: 7.567 train/topo_loss_epoch: 0.871 train/accuracy_epoch: 0.000                 
+┏━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name         ┃ Type                ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model        │ VisionModel         │ 64.6 M │ train │     0 │
+│ 1 │ ce_loss_fn   │ CrossEntropyLoss    │      0 │ train │     0 │
+│ 2 │ topo_loss_fn │ SignatureLoss       │      0 │ train │     0 │
+│ 3 │ vr           │ VietorisRipsComplex │      0 │ train │     0 │
+└───┴──────────────┴─────────────────────┴────────┴───────┴───────┘
+Trainable params: 64.6 M                                                                                                                                                                        
+Non-trainable params: 0                                                                                                                                                                         
+Total params: 64.6 M                                                                                                                                                                            
+Total estimated model params size (MB): 258                                                                                                                                                     
+Modules in train mode: 28                                                                                                                                                                       
+Modules in eval mode: 0                                                                                                                                                                         
+Total FLOPs: 0                                                                                                                                                                                  
+Epoch 11/299 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1112/1112 0:00:45 • 0:00:00 25.93it/s v_num: 0.000 train/loss_step: 8.223 train/ce_loss_step: 7.508 train/topo_loss_step: 0.715           
+                                                                                            train/accuracy_step: 0.000 val/ce_loss: 7.591 val/accuracy: 0.000 train/loss_epoch: 8.431           
+                                                                                            train/ce_loss_epoch: 7.567 train/topo_loss_epoch: 0.864 train/accuracy_epoch: 0.000                 
